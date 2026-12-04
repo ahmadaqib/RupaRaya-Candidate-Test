@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Denah Rak Gudang</title>
+  </head>
+  <body>
+    <header class="bilah-atas">
+      <h1>Denah Rak Gudang</h1>
+      <select id="pilih-gudang" aria-label="Pilih gudang"></select>
+      <input id="cari-barang" type="search" placeholder="Cari barang" autocomplete="off" />
+    </header>
+
+    <main class="area">
+      <div id="kanvas" class="kanvas"></div>
+      <div id="judul" class="judul">Menampilkan: -</div>
+      <aside id="detail" class="detail">
+        <p class="detail-kosong">Klik rak untuk melihat detail.</p>
+      </aside>
+    </main>
+
+    <footer id="status" class="status"></footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

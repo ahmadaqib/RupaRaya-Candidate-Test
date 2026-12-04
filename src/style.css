@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #1f2329;
+  background: #f3f5f8;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.bilah-atas {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  background: #fff;
+  border-bottom: 1px solid #dde1e6;
+}
+
+.bilah-atas h1 {
+  margin: 0 auto 0 0;
+  font-size: 16px;
+}
+
+.bilah-atas select,
+.bilah-atas input {
+  height: 32px;
+  padding: 0 10px;
+  font: inherit;
+  font-size: 14px;
+  border: 1px solid #c8cdd3;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.bilah-atas input {
+  width: 240px;
+}
+
+.area {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+
+.kanvas {
+  position: absolute;
+  inset: 0;
+}
+
+.judul {
+  position: absolute;
+  top: 12px;
+  left: 16px;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 6px;
+  pointer-events: none;
+}
+
+.detail {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  width: 260px;
+  padding: 14px 16px;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid #dde1e6;
+  border-radius: 8px;
+}
+
+.detail h2 {
+  margin: 0 0 10px;
+  font-size: 15px;
+}
+
+.detail dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 12px;
+  margin: 0 0 10px;
+}
+
+.detail dt {
+  color: #6b7280;
+}
+
+.detail dd {
+  margin: 0;
+}
+
+.detail-kosong {
+  margin: 0;
+  color: #6b7280;
+}
+
+.label {
+  display: inline-block;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 999px;
+}
+
+.label-menipis {
+  background: #fdf0c2;
+  color: #8a6100;
+}
+
+.label-habis {
+  background: #fde2e2;
+  color: #a3272c;
+}
+
+.status {
+  padding: 6px 16px;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 12px;
+  color: #4b5563;
+  background: #fff;
+  border-top: 1px solid #dde1e6;
+  white-space: pre;
+}
